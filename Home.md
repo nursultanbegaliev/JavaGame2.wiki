@@ -1,4 +1,4 @@
-![image com science department]()
+![image com science department](https://github.com/nursultanbegaliev/JavaGame2/blob/master/Github/comsiencedepartment.png)
 
 # Project Proposal
 
